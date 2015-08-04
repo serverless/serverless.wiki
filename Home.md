@@ -1,13 +1,13 @@
 Table Of Contents:
 
-##### [JAWS Installation](https://github.com/servant-app/JAWS/wiki/Installation)
+##### [Installation](https://github.com/servant-app/JAWS/wiki/JAWS-Installation)
 
 The JAWS Installation Guide.
 
-##### [JAWS Cheatsheet](https://github.com/servant-app/JAWS/wiki/Cheatsheet)
+##### [Cheatsheet](https://github.com/servant-app/JAWS/wiki/JAWS-Cheatsheet)
 
 Step-by-step directions on how to do JAWS development tasks.
 
-##### [JAWS Optimization](https://github.com/servant-app/JAWS/wiki/Optimization)
+##### [Optimization](https://github.com/servant-app/JAWS/wiki/JAWS-Optimization)
 
 How to optimize the performance of your JAWS application and AWS Services.
