@@ -1,8 +1,6 @@
 Here is how to optimize your JAWS app for performance.
 
-### AWS Lambda
-
-##### Cold-Starts
+### AWS Lambda Cold-Starts Issue
 
 AWS Lambda functions take 1-3x longer after ~5 minutes of inactivity.  AWS's infrastructure de-prioritizes inactive Lambda functions.  Further, if you are using DynamoDB within your Lambda functions, this problem is compounded because DynamoDB requests also take much longer after ~5 minutes of inactivity.  Here is how we recommend mitigating this issue:
 
