@@ -2,10 +2,10 @@
 
 Starting from the beginning, this Guide will walk you through the JAWS set-up process.
 
-## AWS Account Set-Up
+### AWS Account Set-Up
 * Create or login to your Amazon Web Services Account and go the the Identity & Access Management (IAM) Page.
 
-## DynamoDB
+### DynamoDB
 * You must have an AWS account and have created an IAM User that has permission to perform DynamoDB tasks.
 * Go to DynamoDB in the AWS Management Console and click *Create Table*.
 * Let's create a table for **Users**.  You can call it *myapp_users*.  Remember, DynamoDB stores all data for all of your apps in tables listed in this screen.  So, it's a good idea to prefix each table with the app the table is storing data for.
