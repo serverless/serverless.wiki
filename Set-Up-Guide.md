@@ -2,10 +2,34 @@
 
 Starting from the beginning, this Guide will walk you through the JAWS set-up process.
 
-### AWS Account Set-Up
-* Create or login to your Amazon Web Services Account and go the the Identity & Access Management (IAM) Page.
+#### AWS Account Set-Up
 
-### DynamoDB
+###### Create An IAM User
+
+We're going to create an admin User which can access and configure all services in your AWS account.  JAWS uses this to automate tasks for you (e.g., upload and create lambda functions).
+
+* Create or login to your Amazon Web Services Account and go the the Identity & Access Management (IAM) Page.
+* Click on *Users* and then *Create New Users*.  Enter *jaws_user* in the first field and click *Create*.
+* View and copy the security credentials/API Keys.  In your local JAWS app, open the `temp.env` file located in the `lib` folder.  Add the *Access Key* and *Secret Access Key* from your newly created IAM User to the `temp.env` file like this:
+
+       AWS_ADMIN_ACCESS_KEY=AKIAASLKFJSAOFIJASJ
+       AWS_ADMIN_SECRET_ACCESS_KEY=ka89Juak8LJHSLJljaaslj82920kpqmzkKD
+
+* In the User record in the AWS IAM Dashboard, look for *Managed Policies* and click *Attach Policy*.  In the next screen, search for and select *AdministratorAccess* then click *Attach*.
+
+###### Create An IAM Role
+
+Next, we're going to create a *Role* in the AWS IAM dashboard.  The *Role* is used by your Lambda functions so that they can access other services in your AWS account (e.g, DynamoDB, S3, etc.).
+ 
+* In the AWS IAM Screen, click on *Roles* and *Create New Role*.  Name the new role *jaws_lambda_role*.
+* In the page of your newly created *jaws_lambda_role*, look for *Managed Policies* and click *Attach Policy*.  Search for and select *AWSLambdaFullAccess* and click *Attach*.
+* In the page of your newly create *jaws_lambda_role*, copy the *Role ARN*.  Go back in your local JAWS app, open `temp.env` again, and paste in the Role ARN like this:
+
+       AWS_LAMBDA_ROLE_ARN=arn:aws:iam::1498573829103:role/jaws_lambda_role
+
+* Lastly, rename the `temp.env` file in your local JAWS app to `.env`.
+
+#### AWS DynamoDB Set-Up
 * You must have an AWS account and have created an IAM User that has permission to perform DynamoDB tasks.
 * Go to DynamoDB in the AWS Management Console and click *Create Table*.
 * Let's create a table for **Users**.  You can call it *myapp_users*.  Remember, DynamoDB stores all data for all of your apps in tables listed in this screen.  So, it's a good idea to prefix each table with the app the table is storing data for.
