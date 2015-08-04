@@ -11,3 +11,16 @@
 * Use this JAWS CLI in the root folder of your Lambda function to run/test it locally:
         
         $ jaws run
+
+
+### Deploy A Lambda Function For Your API
+
+* Navigate to the function you want to deploy in the `api` folder.
+
+* Make sure the `lambda.json` settings are configured correctly.  The `Role` in `lambda.json` defaults to the `AWS_LAMBDA_ROLE_ARN` in `lib/.env` if you do not specify one.
+
+* Make sure you all npm dependencies have been installed. Except for your `lib` folder which should exist in your function's `node_modules` as an empty folder since it is [sym-linked](https://egghead.io/lessons/node-js-using-npm-link-to-use-node-modules-that-are-in-progress).  JAWS will copy, zip and upload your function's code, node modules and `lib` folder to your AWS account.
+
+* Use this JAWS CLI in the root folder of your Lambda function to deploy it:
+        
+        $ jaws deploy
