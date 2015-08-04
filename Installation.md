@@ -1,5 +1,3 @@
-# JAWS Installation Guide
-
 Starting from the beginning, this Guide will walk you through the JAWS set-up process.
 
 ***
