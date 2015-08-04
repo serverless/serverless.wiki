@@ -4,7 +4,7 @@ Table Of Contents:
 
 The JAWS Installation Guide.
 
-##### [Installation](https://github.com/servant-app/JAWS/wiki/Cheatsheet)
+##### [Cheatsheet](https://github.com/servant-app/JAWS/wiki/Cheatsheet)
 
 Step-by-step directions on how to do JAWS development tasks.
 
