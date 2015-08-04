@@ -1,4 +1,9 @@
-# Jaws Set-Up Guide
+# JAWS Set-Up Guide
+
+Starting from the beginning, this Guide will walk you through the JAWS set-up process.
+
+## AWS Account Set-Up
+* Create or login to your Amazon Web Services Account and go the the Identity & Access Management (IAM) Page.
 
 ## DynamoDB
 * You must have an AWS account and have created an IAM User that has permission to perform DynamoDB tasks.
