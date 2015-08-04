@@ -2,6 +2,8 @@
 
 Starting from the beginning, this Guide will walk you through the JAWS set-up process.
 
+***
+
 #### AWS Account Set-Up
 
 ###### Create An IAM User
@@ -14,8 +16,8 @@ We're going to create an admin User which can access and configure all services 
 
 * View and copy the security credentials/API Keys.  In your local JAWS app, open the `temp.env` file located in the `lib` folder.  Add the *Access Key* and *Secret Access Key* from your newly created IAM User to the `temp.env` file like this:
 
-       `AWS_ADMIN_ACCESS_KEY=AKIAASLKFJSAOFIJASJ`
-       `AWS_ADMIN_SECRET_ACCESS_KEY=ka89Juak8LJHSLJljaaslj82920kpqmzkKD`
+        AWS_ADMIN_ACCESS_KEY=AKIAASLKFJSAOFIJASJ
+        AWS_ADMIN_SECRET_ACCESS_KEY=ka89Juak8LJHSLJljaaslj82920kpqmzkKD
 
 * In the User record in the AWS IAM Dashboard, look for *Managed Policies* and click *Attach Policy*.  In the next screen, search for and select *AdministratorAccess* then click *Attach*.
 
@@ -29,9 +31,11 @@ Next, we're going to create a *Role* in the AWS IAM dashboard.  The *Role* is us
 
 * In the page of your newly create *jaws_lambda_role*, copy the *Role ARN*.  Go back in your local JAWS app, open `temp.env` again, and paste in the Role ARN like this:
 
-       `AWS_LAMBDA_ROLE_ARN=arn:aws:iam::1498573829103:role/jaws_lambda_role`
+        AWS_LAMBDA_ROLE_ARN=arn:aws:iam::1498573829103:role/jaws_lambda_role
 
 * Lastly, rename the `temp.env` file in your local JAWS app to `.env`.
+
+***
 
 #### AWS DynamoDB "Users" Table Set-Up
 
@@ -47,4 +51,4 @@ We'll create your first table in DynamoDB for the *Users* of your application.  
 
 * On the next screen, we're going to create a *Global Secondary Index* for looking up Users by email address, so select that as the *Index Type*.  In *Index Hash Key* put *email*.  Leave the *Index Range Key* blank and select *Add Index To Table*.  
 
-* Continue through the Wizard until the table is being created (which might take ~5 mins).
+* Continue through the Wizard until the table is being created (which might take ~5 mins).  When the table is created, you should be able to run the JAWS API User lambda functions locally.
