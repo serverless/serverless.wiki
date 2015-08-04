@@ -52,3 +52,7 @@ We'll create your first table in DynamoDB for the *Users* of your application.  
 * On the next screen, we're going to create a *Global Secondary Index* for looking up Users by email address, so select that as the *Index Type*.  In *Index Hash Key* put *email*.  Leave the *Index Range Key* blank and select *Add Index To Table*.  
 
 * Continue through the Wizard until the table is being created (which might take ~5 mins).  When the table is created, you should be able to run the JAWS API User lambda functions locally.
+
+***
+
+### Now, check out the Development cheatsheet to develop and deploy Lambda functions with JAWS.
