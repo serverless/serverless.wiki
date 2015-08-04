@@ -1,3 +1,6 @@
+Simple, step-by-step instructions on how to do development tasks with JAWS...
+
+
 ### Create A New Lambda Function
 
 * Go to the `api` folder which contains Lambda functions for each of your API routes.
