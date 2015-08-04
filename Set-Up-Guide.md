@@ -55,4 +55,22 @@ We'll create your first table in DynamoDB for the *Users* of your application.  
 
 ***
 
+#### NPM Link `Lib` With Your Lambda Functions
+
+The `lib` folder is intended for code you want to share across all of your Lambda functions.  The `lib` folder is an npm module, which you can `require` into your Lambda functions.  While developing locally, you can `sym-link` the `lib` folder into your Lambda functions, so that all changes you make in the `lib` folder are instantly accessible in all of your lambda functions.
+
+* [Watch this short and awesome tutorial on 'npm link'](https://egghead.io/lessons/node-js-using-npm-link-to-use-node-modules-that-are-in-progress)
+
+* Run `npm link` in `lib` folder's root directory.  Make sure you know what the `lib` module is named in the `package.json`.  It's `app-lib` by default.
+
+* In all of your Lambda functions root directories, run `npm link <lib module name>`.  
+
+        npm link app-lib
+
+* Now all changes in `lib` will work in across your lambda functions.
+
+* Don't forget to do this for new lambda functions you create!
+
+***
+
 ### Now, check out the Development cheatsheet to develop and deploy Lambda functions with JAWS.
