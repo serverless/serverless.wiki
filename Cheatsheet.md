@@ -1,4 +1,4 @@
-Simple, step-by-step instructions on how to do development tasks with JAWS...
+**Step-by-step instructions on how to do development tasks with JAWS...**
 
 
 ### Create A New Lambda Function
