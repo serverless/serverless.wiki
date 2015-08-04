@@ -7,3 +7,7 @@
 * Copy one of the existing functions that JAWS comes with so that you have all of the files required for your Lambda function: `lambda.json`, `event.json`, `package.json`, `index.js`.
 
 * Make sure you sym-link your `lib` folder to your new Lambda function.  This enables any changes you make in `lib` to be present in your Lambda functions.  [Here is a great guide on how to do that.](https://egghead.io/lessons/node-js-using-npm-link-to-use-node-modules-that-are-in-progress)
+
+* Use this JAWS CLI in the root folder of your Lambda function to run/test it locally:
+        
+        $ jaws run
