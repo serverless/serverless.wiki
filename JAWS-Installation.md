@@ -85,4 +85,4 @@ JAWS comes with a Command Line Interface you can use to help you develop faster,
 
 ***
 
-### Now, check out the Development cheatsheet to develop and deploy Lambda functions with JAWS.
+### [Now, use the "JAWS Cheatsheet" to rapidly develop and deploy Lambda functions](https://github.com/servant-app/JAWS/wiki/JAWS-Cheatsheet)
