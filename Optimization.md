@@ -1,4 +1,4 @@
-Here is how to optimize your JAWS app for performance.
+**Here is how to optimize your JAWS app for performance...**
 
 ### AWS Lambda Cold-Starts Issue
 
