@@ -73,4 +73,18 @@ The `lib` folder is intended for code you want to share across all of your Lambd
 
 ***
 
+#### Install the JAWS CLI (Command Line Interface)
+
+JAWS comes with a Command Line Interface you can use to help you develop faster, but you need to install it first.  For now, we recommend installing it from local code instead of via the npm registry.  This way, you can go into the `cli` folder and edit the command line interface to your liking.
+
+* Go to the `cli` root folder and run:
+
+        npm install ./ -g
+
+* Now, you should be able to run commands like this:
+
+        $ jaws run  // Runs a lambda function locally if you're in its root directory
+
+***
+
 ### Now, check out the Development cheatsheet to develop and deploy Lambda functions with JAWS.
