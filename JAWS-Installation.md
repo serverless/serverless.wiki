@@ -85,7 +85,7 @@ JAWS comes with a Command Line Interface you can use to help you develop faster,
 
 ***
 
-#### Add An ISSUER and SECRET for your JSON Web Tokens
+#### Set-Up Your JSON Web Tokens
 
 * Open up the `lib/.env` file from before and add a random string to the variable `JWT_SECRET`.
 
@@ -94,5 +94,7 @@ JAWS comes with a Command Line Interface you can use to help you develop faster,
 * Add the name of your app (or any other identifier) to `JWT_ISSUER`.
 
         JWT_ISSUER=myapp
+
+***
 
 ### [Now, use the "JAWS Cheatsheet" to rapidly develop and deploy Lambda functions](https://github.com/servant-app/JAWS/wiki/JAWS-Cheatsheet)
