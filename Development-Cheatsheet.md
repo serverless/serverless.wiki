@@ -1,4 +1,4 @@
-### Create A New Lambda Function For Your API
+### Create A New Lambda Function
 
 * Go to the `api` folder which contains Lambda functions for each of your API routes.
 
@@ -13,7 +13,7 @@
         $ jaws run
 
 
-### Deploy A Lambda Function For Your API
+### Deploy A Lambda Function
 
 * Navigate to the function you want to deploy in the `api` folder.
 
