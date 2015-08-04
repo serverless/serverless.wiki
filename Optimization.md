@@ -1,4 +1,4 @@
-# The JAWS Optimization Guide
+Here is how to optimize your JAWS app for performance.
 
 ### AWS Lambda
 
