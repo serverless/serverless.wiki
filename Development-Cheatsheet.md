@@ -1,4 +1,4 @@
-## Create A New Lambda Function For Your API
+### Create A New Lambda Function For Your API
 
 * Go to the `api` folder which contains Lambda functions for each of your API routes.
 
