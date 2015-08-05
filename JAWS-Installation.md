@@ -59,6 +59,14 @@ We'll create your first table in DynamoDB for the *Users* of your application.  
 
 ***
 
+#### Run `npm install`
+
+Both the `lib` module and `cli` module require your to go into their root folders and run `npm install`.
+
+Now, is a good time to do this.
+
+***
+
 #### NPM Link `Lib` With Your Lambda Functions
 
 The `lib` folder is intended for code you want to share across all of your Lambda functions.  The `lib` folder is an npm module, which you can `require` into your Lambda functions.  While developing locally, you can `sym-link` the `lib` folder into your Lambda functions, so that all changes you make in the `lib` folder are instantly accessible in all of your lambda functions.
