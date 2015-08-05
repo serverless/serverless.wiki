@@ -4,6 +4,12 @@
 
 #### AWS Account Set-Up
 
+###### AWS Free Tier
+
+AWS gives you a ton of free resources whenever you create a new AWS account.  This is called the free tier.  It includes a massive allowance of free Lambda Requests, DynamoDB tables, S3 storage, and more.
+
+Before building JAWS apps, we strongly recommend starting with a fresh AWS account for maximum cost savings.
+
 ###### Create An IAM User
 
 We're going to create an admin User which can access and configure all services in your AWS account.  JAWS uses this to automate tasks for you (e.g., upload and create lambda functions).
