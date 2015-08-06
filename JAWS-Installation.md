@@ -73,11 +73,11 @@ The `lib` folder is intended for code you want to share across all of your Lambd
 
 * [Watch this short and awesome tutorial on 'npm link'](https://egghead.io/lessons/node-js-using-npm-link-to-use-node-modules-that-are-in-progress)
 
-* Run `npm link` in `lib` folder's root directory.  Make sure you know what the `lib` module is named in the `package.json`.  It's `app-lib` by default.
+* Run `npm link` in `lib` folder's root directory.  Make sure you know what the `lib` module is named in the `package.json`.  It's `jaws-lib` by default.
 
 * In all of your Lambda functions root directories, run `npm link <lib module name>`.  
 
-        npm link app-lib
+        npm link jaws-lib
 
 * Now all changes in `lib` will work in across your lambda functions.
 
