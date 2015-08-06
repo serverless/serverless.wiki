@@ -13,7 +13,7 @@ From what we've read, AWS CPU performance is tied to the *Memory Size* of your L
 Keep your codebase lean so that less code is read on initialization.  The JAWS `lib` folder is designed so that you can only require in the specific code that you need for your function.  Use small modules from npm.
 
 ### AWS Pop-Up Loft
-
+#### San Francisco
 AWS has an office/loft in downtown San Francisco where you can meet with an AWS engineer for free to discuss your project and your use of AWS services.  It's an incredibly valuable resource, but I don't think many people know about it. 
 
 All you have to do is schedule a meeting in advance.  Meetings can last up to 1 hour and can be scheduled M-F during normal business hours.
@@ -22,3 +22,5 @@ Further, their office and loft is also a free co-working space, as long as you a
 
 Again, all of this costs nothing.  If you're in SF, or traveling there, check it out!
 
+#### New York City
+see: https://aws.amazon.com/start-ups/loft/ny-loft/
