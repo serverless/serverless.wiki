@@ -65,7 +65,7 @@ We'll create your first table in DynamoDB for the *Users* of your application.  
 
 #### Run `npm install`
 
-Both the `lib` module and `cli` module require your to go into their root folders and run `npm install`.
+Both the `lib` module and `cli` module require you to go into their root folders and run `npm install`.
 
 Now, is a good time to do this.
 
