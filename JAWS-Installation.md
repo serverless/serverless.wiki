@@ -12,7 +12,7 @@ Before building JAWS apps, we strongly recommend starting with a fresh AWS accou
 
 ###### Create An IAM User
 
-We're going to create an admin User which can access and configure all services in your AWS account.  JAWS uses this to automate tasks for you (e.g., upload and create lambda functions).
+We're going to create an admin User which can access and configure all services in your AWS account.  Part of what JAWS does is automate AWS tasks for you (e.g., upload and create lambda functions), but JAWS needs *Admin* access to your AWS account to perform these automations.
 
 * Create or login to your Amazon Web Services Account and go the the Identity & Access Management (IAM) Page.
 
@@ -31,7 +31,9 @@ Next, we're going to create a *Role* in the AWS IAM dashboard.  The *Role* is us
  
 * In the AWS IAM Screen, click on *Roles* and *Create New Role*.  Name the new role *jaws_lambda_role*.
 
-* In the page of your newly created *jaws_lambda_role*, look for *Managed Policies* and click *Attach Policy*.  Search for and select *AWSLambdaFullAccess* and click *Attach*.
+* In the *Select Role Type* page, choose *AWS Lambda*
+
+* In the *Attach Policy* page, search for and select *AWSLambdaFullAccess* and click *Attach*.
 
 * In the page of your newly create *jaws_lambda_role*, copy the *Role ARN*.  Go back in your local JAWS app, open `temp.env` again, and paste in the Role ARN like this:
 
@@ -51,11 +53,13 @@ We'll create your first table in DynamoDB for the *Users* of your application.  
 
 * DynamoDB stores the data for all of your apps in tables listed in this single screen.  So, it's a good idea to prefix each table with the app the table is storing data for.  If you're just getting started with JAWS, call your table *jaws_users* for now.  Also, In each *Model* in the `lib` folder of JAWS, you are able to set the `dyanmodb_table` variable so that you can easily switch out table names in your app.  This is helpful when using multiple environments.
 
-* For *Primary Key Type*, select *Hash And Range*.  This allows the table to have one unique property (Hash) and one non-unique property that can be used for sorting and other queries (Range).  The *Hash Attribute Name* for the **Users Table** is going to be *_id* and it's a *String*.  The *Range Attribute Name* is going to be a date, however we're going to store dates in Unix time, which is a *Number*, and the *Range Attribute Name* should be *created*.
+* For *Primary Key Type*, select *Hash*.  The *Hash* is a consistent property on all of your records that will uniquely identify the record (i.e., an "ID").  The *Hash Attribute Name* for the **Users Table** is going to be *_id* and it's a *String*.
 
 * On the next screen, we're going to create a *Global Secondary Index* for looking up Users by email address, so select that as the *Index Type*.  In *Index Hash Key* put *email*.  Leave the *Index Range Key* blank and select *Add Index To Table*.  
 
 * Continue through the Wizard until the table is being created (which might take ~5 mins).  When the table is created, you should be able to run the JAWS API User lambda functions locally.
+
+* Again, if you are on the AWS free tier and this is your first DynamoDB table, this will cost you nothing!
 
 ***
 
