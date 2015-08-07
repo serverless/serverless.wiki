@@ -37,7 +37,7 @@ Next, we're going to create a *Role* in the AWS IAM dashboard.  The *Role* is us
 
 * In the page of your newly create *jaws_lambda_role*, copy the *Role ARN*.  Go back in your local JAWS app, open `temp.env` again, and paste in the Role ARN like this:
 
-        AWS_LAMBDA_ROLE_ARN=arn:aws:iam::1498573829103:role/jaws_lambda_role
+        AWS_LAMBDA_ROLE_ARN=arn:aws:iam::123456789012:role/jaws_lambda_role
 
 * Lastly, rename the `temp.env` file in your local JAWS app to `.env`.
 
