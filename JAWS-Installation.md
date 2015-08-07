@@ -20,8 +20,8 @@ We're going to create an admin User which can access and configure all services 
 
 * View and copy the security credentials/API Keys.  In your local JAWS app, open the `temp.env` file located in the `lib` folder.  Add the *Access Key* and *Secret Access Key* from your newly created IAM User to the `temp.env` file like this:
 
-        AWS_ADMIN_ACCESS_KEY=AKIAASLKFJSAOFIJASJ
-        AWS_ADMIN_SECRET_ACCESS_KEY=ka89Juak8LJHSLJljaaslj82920kpqmzkKD
+        AWS_ADMIN_ACCESS_KEY=AKIAIOSFODNN7EXAMPLE
+        AWS_ADMIN_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 
 * In the User record in the AWS IAM Dashboard, look for *Managed Policies* and click *Attach Policy*.  In the next screen, search for and select *AdministratorAccess* then click *Attach*.
 
