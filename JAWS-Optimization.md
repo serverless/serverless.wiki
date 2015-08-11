@@ -2,13 +2,13 @@
 
 ### AWS Lambda Cold-Start Issue
 
-AWS de-prioritizes Lambda functions after ~5 minutes of inactivity.  When a Lambda function has been de-prioritized, the next invocation will take 1-3x longer to process because the AWS infrastructure has to spin up your code in a new container.  This is known as the **"Lambda Cold-Start Issue"** and it specifically affects Lambdas using Node.js as their runtime.  
+AWS de-prioritizes Lambda functions after ~5 minutes of inactivity (aka it becomes "cold").  When a Lambda function is cold, the next initial invocation will take ~1-3x longer in duration because AWS's infrastructure has to spin up your code in a new container.  This is known as the **"Lambda Cold-Start Issue"** and it specifically affects Lambdas using Node.js as their runtime.  After the initial invocation, requests will be much faster because your Lambda function has already been initialized in a container (aka it's "hot").  But, this is an issue when considering using Lambdas + Node.js to perform tasks where low-latency is key (e.g., REST APIs).
 
-After the initial invocation, requests will be much faster because your Lambda function has already been initialized in a container (aka it's "hot").  AWS is well aware of this issue and they are currently working on several strategies to improve it.  Keep in mind, building instant, on-demand computing resources at the scale AWS works at is tough!  So, while they work on that, here is what you can do to improve Lambda performance today:
+AWS is well aware of this issue and they are currently implementing several strategies to improve it (keep in mind, building instant, on-demand computing resources at the scale AWS works at is tough!).  So, while they work on that, here is what you can do to improve Lambda performance today:
 
 **Memory Size**
 
-AWS Lambda gives you CPU performance proportional to the *Memory Size* of your Lambda functions.  Dialing up the memory of your Lambda function gives you better CPU performance.  This is one of the biggest performance gains you will get.  
+AWS Lambda gives you CPU performance proportional to the *Memory Size* you set for your functions.  Dialing up the memory of your Lambda function gives you better CPU performance.  This is one of the biggest performance gains you will get.  
 
 If you are building a new app and you expect your Lambdas to be invoked infrequently, start with a lot of memory.  Once your application has more frequent requests, you won't need as much memory since it is less likely that your lambdas will be cold.  
 
@@ -16,7 +16,9 @@ Remember to use the AWS free tier to help mitigate any cost impact of increasing
 
 **Lean Codebase**
 
-Keep your Lambda code lean.  Use as few dependencies as possible. This way, there is less code for AWS Lambda to transfer around and initialize.  This is important.  It's also very important if you are using the `aws-sdk` in your Lambda.  Remember, the `aws-sdk` is big already.
+Keep your Lambda code lean.  Use as few dependencies as possible. This way, there is less code for AWS Lambda to transfer around and initialize.  This is important.  
+
+This is even more important if you are using the `aws-sdk` in your Lambda.  Remember, the `aws-sdk` is big already and it will result in more start-up latency.
 
 JAWS will always be designed to help you use the least amount of code as possible in your Lambdas.
 
