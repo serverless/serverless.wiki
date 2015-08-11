@@ -51,11 +51,13 @@ We'll create your first table in DynamoDB for the *Users* of your application.  
 
 * Go to DynamoDB in the AWS Management Console and click *Create Table*.
 
-* DynamoDB stores the data for all of your apps in tables listed in this single screen.  So, it's a good idea to prefix each table with the app the table is storing data for.  If you're just getting started with JAWS, call your table *jaws_users* for now.  Also, In each *Model* in the `lib` folder of JAWS, you are able to set the `dyanmodb_table` variable so that you can easily switch out table names in your app.  This is helpful when using multiple environments.
+* Name the table `jaws_users`.  
 
-* For *Primary Key Type*, select *Hash*.  The *Hash* is a consistent property on all of your records that will uniquely identify the record (i.e., an "ID").  The *Hash Attribute Name* for the **Users Table** is going to be *_id* and it's a *String*.
+Advanced Note: In each *Model* in the `lib` folder of JAWS, you are able to set the `dynamodb_table` variable so that you can easily switch out table names in your app.  This is helpful when using multiple environments.
 
-* On the next screen, we're going to create a *Global Secondary Index* for looking up Users by email address, so select that as the *Index Type*.  In *Index Hash Key* put *email*.  Leave the *Index Range Key* blank and select *Add Index To Table*.  
+* For *Primary Key Type*, select *Hash*.  The *Hash Attribute Name* is *_id* and it's a *String*.
+
+* On the next screen, create a *Global Secondary Index*.  In *Index Hash Key* put *email*.  Leave the *Index Range Key* blank and select *Add Index To Table*.  
 
 * Continue through the Wizard until the table is being created (which might take ~5 mins).  When the table is created, you should be able to run the JAWS API User lambda functions locally.
 
