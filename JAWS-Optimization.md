@@ -18,7 +18,7 @@ Remember to use the AWS free tier to help mitigate any cost impact of increasing
 
 Keep your Lambda code lean.  Use as few dependencies as possible. This way, there is less code for AWS Lambda to transfer around and initialize.  This is important.  
 
-This is even more important if you are using the `aws-sdk` in your Lambda.  Remember, the `aws-sdk` is big already and it will result in more start-up latency.
+This is even more important if you are using the `aws-sdk` in your Lambda.  Remember, the `aws-sdk` is big already and doing anything with the `aws-sdk` in your lambda function is going to result in more start-up latency because that code has to initialize.
 
 JAWS will always be designed to help you use the least amount of code as possible in your Lambdas.
 
