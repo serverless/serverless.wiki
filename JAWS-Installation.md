@@ -2,6 +2,10 @@
 
 ***
 
+#### Install The Project
+
+Navigate to your project directory and run `npm install --save jaws-stack`
+
 #### AWS Account Set-Up
 
 ###### AWS Free Tier
