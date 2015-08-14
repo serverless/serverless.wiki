@@ -69,9 +69,11 @@ Advanced Note: In each *Model* in the `lib` folder of JAWS, you are able to set 
 
 ***
 
-#### Run `npm install`
+#### Install Dependencies
 
 Both the `lib` module, `cli` module and the `site` module require you to go into their root folders and run `npm install`.
+
+Also, you should run `bower install` in the `site` folder to install the front-end dependencies.
 
 Now, is a good time to do this.
 
