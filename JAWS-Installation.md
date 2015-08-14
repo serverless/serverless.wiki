@@ -71,7 +71,7 @@ Advanced Note: In each *Model* in the `lib` folder of JAWS, you are able to set 
 
 #### Run `npm install`
 
-Both the `lib` module and `cli` module require you to go into their root folders and run `npm install`.
+Both the `lib` module, `cli` module and the `site` module require you to go into their root folders and run `npm install`.
 
 Now, is a good time to do this.
 
