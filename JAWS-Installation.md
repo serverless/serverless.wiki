@@ -1,10 +1,10 @@
-**Starting from the beginning, this Installation Guide will walk you through the JAWS set-up process...**
+**Starting from the beginning, this Installation Guide will walk you through the JAWS set-up process.  All of this will be streamlined in JAWS V1 and we are working hard to deliver V1 ASAP!  In the interim, sorry for all of this...**
 
 ***
 
 #### Install The Project
 
-Navigate to your project directory and run `npm install --save jaws-stack`
+Download the zipfile for JAWS from the Repo's main page.  Please do not install via npm.
 
 #### AWS Account Set-Up
 
