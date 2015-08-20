@@ -89,10 +89,19 @@ We'll create your first table in DynamoDB for the *Users* of your application.  
 
 #### Install Dependencies
 
-Both the `lib` module, `cli` module and the `site` module require you to go into their root folders and run `npm install`.
+**Note:** These step might require sudo access depending on your setup.
 
-Also, you should run `bower install` in the `site` folder to install the front-end dependencies.
-
+Ensure you have [npm](https://docs.npmjs.com/getting-started/installing-node) and [bower](http://bower.io/) installed.
+From the root of your project:
+```
+cd lib
+npm install
+cd cli
+npm install
+cd site
+npm install
+bower install
+```
 Now, is a good time to do this.
 
 ***
