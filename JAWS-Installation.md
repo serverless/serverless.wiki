@@ -58,19 +58,31 @@ Next, we're going to create a *Role* in the AWS IAM dashboard.  The *Role* is us
 We'll create your first table in DynamoDB for the *Users* of your application.  The JAWS app comes with basic *User* sign-up/sign-in/show functions, so it expects to have this table created, before you do anything.
 
 * You must have completed the AWS Account Set-Up Guide above before doing this.
-
 * Go to DynamoDB in the AWS Management Console and click *Create Table*.
-
-* Name the table `jaws_users`.  
-
-Advanced Note: In each *Model* in the `lib` folder of JAWS, you are able to set the `dynamodb_table` variable so that you can easily switch out table names in your app.  This is helpful when using multiple environments.
-
-* For *Primary Key Type*, select *Hash*.  The *Hash Attribute Name* is *_id* and it's a *String*.
-
-* On the next screen, create a *Global Secondary Index*.  In *Index Hash Key* put *email*.  Leave the *Index Range Key* blank and select *Add Index To Table*.  
-
-* Continue through the Wizard until the table is being created (which might take ~5 mins).  When the table is created, you should be able to run the JAWS API User lambda functions locally.
-
+* On the Primary Key screen:
+  * Enter `jaws_users` as the *Table Name*    
+    **Advanced Note:** In each *Model* in the `lib` folder of JAWS, you are able to set the `dynamodb_table` variable so that you can easily switch out table names in your app.  This is helpful when using multiple environments.
+  * Select `Hash` as the *Primary Key Type*
+  * Select `String` as the *Hash Attribute* type.
+  * Enter `_id` as the *Hash Attribute Name*
+  * Click *Continue*
+* On the Add Indexes (optional) screen:
+  * Create an index
+    * Select *Global Secondary Index* as the *Index Type*
+    * Enter `email` as the *Index Hash Key* using *String* as the type
+    * Leave *Index Range Key* blank
+    * Leave *Index Name* as the default, `email-index`
+    * Leave *Projected Attributes* as *All Attributes*
+    * Click *Add Index To Table*
+  * Click Continue
+* On the Provisioned Throughput Capacity screen, click *Continue* with no changes.
+* On the Additional Options (optional) screen, 
+  * Enter an email address in *Send notification to*
+  * Click *Continue* with no other changes
+* On the Summary screen,
+  * Review the table
+  * Click *Continue*
+* The table will initially be in the `CREATING` status. It might take ~5 mins for the table to be created. When the table is created, you should be able to run the JAWS API User lambda functions locally.
 * Again, if you are on the AWS free tier and this is your first DynamoDB table, this will cost you nothing!
 
 ***
