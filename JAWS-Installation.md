@@ -58,6 +58,7 @@ Next, we're going to create a *Role* in the AWS IAM dashboard.  The *Role* is us
 We'll create your first table in DynamoDB for the *Users* of your application.  The JAWS app comes with basic *User* sign-up/sign-in/show functions, so it expects to have this table created, before you do anything.
 
 * You must have completed the AWS Account Set-Up Guide above before doing this.
+* In the *AWS Management Console* select the *US East (N. Virginia)* region to ensure your resources are in *us-east-1*.
 * Go to DynamoDB in the AWS Management Console and click *Create Table*.
 * On the Primary Key screen:
   * Enter `jaws_users` as the *Table Name*    
