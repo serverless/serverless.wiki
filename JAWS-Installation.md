@@ -37,11 +37,17 @@ Next, we're going to create a *Role* in the AWS IAM dashboard.  The *Role* is us
 
 * In the *Select Role Type* page, choose *AWS Lambda*
 
-* In the *Attach Policy* page, search for and select *AWSLambdaFullAccess* and click *Attach*.
+* In the *Attach Policy* page, search for and select *AWSLambdaFullAccess* and click *Next Step*.
 
-* In the page of your newly create *jaws_lambda_role*, copy the *Role ARN*.  Go back in your local JAWS app, open `temp.env` again, and paste in the Role ARN like this:
+* In the *Review* page:
+ * review your new role to ensure it 
+    * is named *jaws_lambda_role*
+    * has the policy *arn:aws:iam::aws:policy/AWSLambdaFullAccess*.
+ * copy the *Role ARN* and set the `AWS_LAMBDA_ROLE_ARN` value in `temp.env`. For Example,
 
         AWS_LAMBDA_ROLE_ARN=arn:aws:iam::123456789012:role/jaws_lambda_role
+
+ * click *Create Role*.
 
 * Lastly, rename the `temp.env` file in your local JAWS app to `.env`.
 
