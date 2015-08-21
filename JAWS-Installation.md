@@ -119,7 +119,7 @@ The `lib` folder is intended for code you want to share across all of your Lambd
 
         npm link jaws-lib
 
-* Now all changes in `lib` will work in across your lambda functions.
+* Now all changes in `lib` will work in your lambda functions.
 
 * Don't forget to do this for new lambda functions you create!
 
