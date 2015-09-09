@@ -15,3 +15,5 @@ s3://<proj jaws.json:envVarBucket.name>/JAWS/envVars/<projectName>/<stage>
 ## Why optimize code before deployment?
 
 The smaller the size of code, the quicker your container gets up and running.  The less code in the execution path, the quicker your runtime VM returns a result.  Both of these statements verified by AWS Lambda engineers.  See [this issue](https://github.com/aws/aws-sdk-js/issues/696) for an in depth background.
+
+## 
