@@ -12,5 +12,5 @@ The convention is:
 s3://<proj jaws.json:envVarBucket.name>/JAWS/envVars/<projectName>/<stage>
 ```
 
-## Why optimize code?
+## Why optimize code before deployment?
 
