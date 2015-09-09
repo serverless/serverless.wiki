@@ -27,4 +27,4 @@ And put the following in `~/.aws/config`:
 region = us-east-1
 ```
 
-* In the User record in the AWS IAM Dashboard, look for *Managed Policies* and click *Attach Policy*.  In the next screen, search for and select *AdministratorAccess* then click *Attach*.
+* In the User record in the AWS IAM Dashboard, look for *Managed Policies* and click *Attach Policy*.  In the next screen, search for and select *AdministratorAccess* then click *Attach*. **NOTE**: this is not a good security policy - it is only intended to get you up and going.  Please read our [best practices](https://github.com/jaws-framework/JAWS/wiki/v1:best-practices#security) for how this should be done in production.
