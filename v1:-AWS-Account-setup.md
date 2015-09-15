@@ -16,8 +16,8 @@ We're going to create an admin User which can access and configure all services 
 
 ```
 [default]
-AWS_ADMIN_ACCESS_KEY=AKIAIOSFODNN7EXAMPLE
-AWS_ADMIN_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+aws_access_key_id=AKIAIOSFODNN7EXAMPLE
+aws_secret_access_key=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 ```
 
 And put the following in `~/.aws/config`:
