@@ -21,3 +21,7 @@ Not only does this further isolate who can control what parts of your business, 
 For example, you could have a 'staging' API gateway and Lambda environment that points at your 'prod' data model, as a way to do a quick sanity test before rolling your Lambda/Gateway code live.  This design pattern also helps facilitate cross development between engineers in your organization.
 
 All the JAWS tooling has a `-d, --dont-exe-cf` option that will simply update your `jaws-cf.json` file.  You can then look at a diff of the changes and choose to include them in your app and data model CFJ files, which then are executed by putting them into the AWS CF UI - by an admin with priv. to do so, and who has 2FA on.  See security section above for more details.
+
+# Project names
+
+We recommend using camelCase for project names.  JAWS uses CloudFormation heavily and they tokenize resources names with `-`.
