@@ -2,10 +2,7 @@
 Official: **J**ust **A**WS **W**ithout **S**ervers
 
 Other:
-* **J**ury-rigged **A**pps **W**hile **S**lacking
-* **J**ust **A**nother **W**orthwhile **S**olution
 * **J**acked **A**WS **W**ith **S**teroids
-* **J**okingly **A**wesome **W**eb **S**atire
 
 <!--
 Template
