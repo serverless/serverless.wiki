@@ -1,3 +1,17 @@
+## What does the JAWS Acronym stand for?
+Official: **J**ust **A**WS **W**ithout **S**ervers
+
+Other:
+* **J**ury-rigged **A**pps **W**hile **S**lacking
+* **J**ust **A**nother **W**orthwhile **S**olution
+* **J**acked **A**WS **W**ith **S**teroids
+* **J**okingly **A**wesome **W**eb **S**atire
+
+<!--
+Template
+* **J** **A** **W** **S**
+-->
+
 ## Why do you use an S3 bucket to store env vars?
 
 You never want to store your service keys / credentials in version control.  IAM policies for S3 allow for fine grain access control.  You only give access to the bucket that contains env vars to people with authority to deploy code.  See the [`jaws env`](https://github.com/jaws-framework/JAWS/blob/v1.0-docs/docs/commands.md#jaws-env) command for more information
